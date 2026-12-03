@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "xenon_materials:tanzanite",
+  "temperature": 922,
+  "result": {
+    "fluid": "xenon_materials:molten_tanzanite",
+    "amount": 100
+  }
+}

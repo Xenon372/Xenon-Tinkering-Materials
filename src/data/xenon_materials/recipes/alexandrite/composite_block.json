@@ -1,0 +1,11 @@
+{
+  "type": "tconstruct:casting_basin",
+  "cast": { "tag": "forge:storage_blocks/emerald" },
+  "cast_consumed": true,
+  "fluid": {
+    "fluid": "xenon_materials:molten_twilight_bronze",
+    "amount": 810
+  },
+  "result": "xenon_materials:alexandrite_block",
+  "cooling_time": 180
+}

@@ -6,27 +6,33 @@
     "xenon_materials:viridium_nugget",
     "xenon_materials:viridium_ingot",
     "xenon_materials:viridium_block",
-	
+    "xenon_materials:molten_viridium_bucket",
+
     "xenon_materials:neutralite_nugget",
     "xenon_materials:neutralite_ingot",
     "xenon_materials:neutralite_block",
-	
+    "xenon_materials:molten_neutralite_bucket",
+
 	"xenon_materials:vermillium_nugget",
 	"xenon_materials:vermillium_ingot",
     "xenon_materials:vermillium_block",
-	
+    "xenon_materials:molten_vermillium_bucket",
+
 	"xenon_materials:midnight_bronze_nugget",
 	"xenon_materials:midnight_bronze_ingot",
     "xenon_materials:midnight_bronze_block",
-	
+    "xenon_materials:molten_midnight_bronze_bucket",
+
 	"xenon_materials:midday_bronze_nugget",
 	"xenon_materials:midday_bronze_ingot",
     "xenon_materials:midday_bronze_block",
+    "xenon_materials:molten_midday_bronze_bucket",
 
     "xenon_materials:twilight_bronze_nugget",
     "xenon_materials:twilight_bronze_ingot",
     "xenon_materials:twilight_bronze_block",
-	
+    "xenon_materials:molten_twilight_bronze_bucket",
+
     "xenon_materials:soggy_paper",
     "xenon_materials:pykrete_bar",
     "xenon_materials:firelight_silk",
@@ -36,33 +42,53 @@
 
     "xenon_materials:jewelslime_gem",
     "xenon_materials:jewelslime_block",
-	
+    "xenon_materials:molten_jewelslime_bucket",
+
 	"xenon_materials:grimslime_nugget",
 	"xenon_materials:grimslime_ingot",
     "xenon_materials:grimslime_block",
-	
+    "xenon_materials:molten_grimslime_bucket",
+
 	"xenon_materials:bluehat_nugget",
 	"xenon_materials:bluehat_ingot",
     "xenon_materials:bluehat_block",
-	
+    "xenon_materials:molten_bluehat_bucket",
+
 	"xenon_materials:platinum_nugget",
 	"xenon_materials:platinum_ingot",
     "xenon_materials:platinum_block",
-	
+
 	"xenon_materials:platinum_gold_nugget",
 	"xenon_materials:platinum_gold_ingot",
     "xenon_materials:platinum_gold_block",
-	
+    "xenon_materials:molten_platinum_gold_bucket",
+
 	"xenon_materials:deepbrass_nugget",
 	"xenon_materials:deepbrass_ingot",
     "xenon_materials:deepbrass_block",
-	
+    "xenon_materials:molten_deepbrass_bucket",
+
 	"xenon_materials:brimsteel_nugget",
 	"xenon_materials:brimsteel_ingot",
     "xenon_materials:brimsteel_block",
-	
+    "xenon_materials:molten_brimsteel_bucket",
+
     "xenon_materials:hardlight_sheet",
     "xenon_materials:hardlight_liquid_sheet",
-    "xenon_materials:hardlight_venom_sheet"
+    "xenon_materials:hardlight_venom_sheet",
+
+    "xenon_materials:heliodor",
+    "xenon_materials:heliodor_block",
+    "xenon_materials:molten_heliodor_bucket",
+
+    "xenon_materials:tanzanite",
+    "xenon_materials:tanzanite_block",
+    "xenon_materials:molten_tanzanite_bucket",
+
+    "xenon_materials:alexandrite",
+    "xenon_materials:alexandrite_block",
+    "xenon_materials:molten_alexandrite_bucket",
+
+    "xenon_materials:liquid_sunlight_bucket"
   ]
 }

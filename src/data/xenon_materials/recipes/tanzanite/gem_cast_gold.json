@@ -1,0 +1,11 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": { "tag": "tconstruct:casts/multi_use/gem" },
+  "cast_consumed": false,
+  "fluid": {
+    "fluid": "xenon_materials:molten_tanzanite",
+    "amount": 100
+  },
+  "result": "xenon_materials:tanzanite",
+  "cooling_time": 80
+}

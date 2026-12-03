@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "fluid": "xenon_materials:molten_tanzanite",
+    "amount": 900
+  },
+  "result": "xenon_materials:tanzanite_block",
+  "cooling_time": 180
+}

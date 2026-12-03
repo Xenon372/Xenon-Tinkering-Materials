@@ -1,0 +1,42 @@
+{
+  "type": "flowing",
+  "slope_distance": 2,
+  "dropoff": 1,
+  "tick_delay": 30,
+  "bucket": {
+    "max_stack_size": 1,
+    "container": "minecraft:bucket"
+  },
+  "block": {
+    "type": "tconstruct:burning_liquid",
+    "burn_time": 6,
+    "damage": 2
+  },
+  "fluid_type": {
+    "parent": "",
+    "still_texture": "xenon_materials:fluid/liquid_sunlight/still",
+    "flowing_texture": "xenon_materials:fluid/liquid_sunlight/flowing",
+    "color": [255,255,255],
+    "density": -1000,
+    "luminosity": 15,
+    "temperature": 1600,
+    "viscosity": 10000,
+    "gaseous": true,
+
+    "motion_scale": 1.0,
+    "fall_distance_modifier": 1.0,
+    
+    "can_push_entity": false,
+    "can_swim": false,
+    "can_drown": false,
+    "can_extinguish": false,
+    "can_hydrate": false,
+    "can_convert_to_source": false,
+    "supports_boating": false,
+    
+    "sounds": {
+      "bucket_fill": "item.bucket.fill_lava",
+      "bucket_empty": "item.bucket.empty_lava"
+    }
+  }
+}

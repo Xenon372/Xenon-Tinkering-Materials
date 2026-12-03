@@ -20,7 +20,7 @@
     "tconstruct:limb": {
       "accuracy": -0.05,
       "draw_speed": -0.15,
-      "durability": 245,
+      "durability": 345,
       "velocity": 0.1
     },
     "tconstruct:maille": {},

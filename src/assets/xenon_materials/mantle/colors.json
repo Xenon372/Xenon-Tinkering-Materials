@@ -35,7 +35,11 @@
 		"firewall":   "#414553",
 		"oscillating":   "#5987C8",
 		"superluminal":   "#5987C8",
-		"crepuscular":   "#7FB0FF"
+		"crepuscular":   "#7FB0FF",
+		"solar_harvest":   "#F8C315",
+		"solar_drive":   "#F8C315",
+		"fractured":   "#72A0FD",
+		"chrysoberyl":   "#522CBA"
   },
   "material.xenon_materials": {
 	  "viridium":    "#44DD4A",
@@ -64,6 +68,9 @@
 	  "hardlight.venom":   "#8EC859",
 	  "hardlight.liquid":   "#FFD658",
 	  "firelight_silk":   "#FF6300",
-	  "twilight_bronze":   "#7FB0FF"
+	  "twilight_bronze":   "#7FB0FF",
+	  "heliodor":   "#F8C315",
+	  "tanzanite":   "#72A0FD",
+	  "alexandrite":   "#522CBA"
   }
 }

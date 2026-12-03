@@ -7,12 +7,12 @@
       "toughness": 0.5
     },
     "tconstruct:plating_chestplate": {
-      "armor": 5.0,
+      "armor": 6.0,
       "durability": 432,
       "toughness": 0.5
     },
     "tconstruct:plating_leggings": {
-      "armor": 4.0,
+      "armor": 5.0,
       "durability": 405,
       "toughness": 0.5
     },

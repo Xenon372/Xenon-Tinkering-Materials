@@ -6,15 +6,15 @@
       "type": "tconstruct:recolor_sprite",
       "color_mapping": {
         "type": "tconstruct:grey_to_color",
-        "palette": [
-          { "grey": 0,   "color": "FF000000" },
-          { "grey": 63,  "color": "FF045200" },
-          { "grey": 102, "color": "FF16640C" },
-          { "grey": 140, "color": "FF1D890F" },
-          { "grey": 178, "color": "FF38BA27" },
-          { "grey": 216, "color": "FF44DD4A" },
-          { "grey": 255, "color": "FFA0FB6B" }
-        ]
+        "palette": {
+          "000": "FF000000",
+          "063": "FF045200",
+          "102": "FF16640C",
+          "140": "FF1D890F",
+          "178": "FF38BA27",
+          "216": "FF44DD4A",
+          "255": "FFA0FB6B"
+        }
       }
     },
     "supportedStats": [

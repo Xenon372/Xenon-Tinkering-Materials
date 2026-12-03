@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_fluid",
+  "fluid": {
+    "fluid": "xenon_materials:molten_alexandrite",
+    "amount": 100
+  },
+  "temperature": 847,
+  "output": "xenon_materials:alexandrite"
+}

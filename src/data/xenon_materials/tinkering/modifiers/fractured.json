@@ -1,0 +1,138 @@
+{
+  "level_display": "tconstruct:default",
+  "modules": [
+    {
+      "type": "tconstruct:conditional_melee_damage",
+      "formula": [
+        "$max_durability",
+        0.5,
+        "*",
+        "duplicate",
+        "$durability",
+        "!-",
+        "non-negative",
+        "!/",
+        "ceil",
+        "$level",
+        "*",
+        0.08,
+        "*",
+        1.0,
+        "+",
+        "$damage",
+        "*"
+      ],
+      "tool": {
+        "type": "mantle:tag",
+        "tag": "tconstruct:modifiable/melee"
+      },
+      "percent": true,
+      "variables": {
+        "durability": "tconstruct:tool_durability",
+        "max_durability": {
+          "type": "tconstruct:tool_stat",
+          "stat": "tconstruct:durability"
+        }
+      }
+    },
+    {
+      "type": "tconstruct:conditional_stat",
+      "formula": [
+        "$max_durability",
+        0.5,
+        "*",
+        "duplicate",
+        "$durability",
+        "!-",
+        "non-negative",
+        "!/",
+        "ceil",
+        "$level",
+        "*",
+        0.75,
+        "*",
+        "$multiplier",
+        "*",
+        "$value",
+        "+"
+      ],
+      "tool": {
+        "type": "mantle:tag",
+        "tag": "tconstruct:modifiable/ranged"
+      },
+      "percent": false,
+      "stat": "tconstruct:projectile_damage",
+      "variables": {
+        "durability": "tconstruct:tool_durability",
+        "max_durability": {
+          "type": "tconstruct:tool_stat",
+          "stat": "tconstruct:durability"
+        }
+      }
+    },
+    {
+      "type": "tconstruct:reduce_tool_damage",
+      "cause": {
+        "type": "mantle:inverted",
+        "inverted_type": "tconstruct:tag",
+        "tag": "tconstruct:durability/bypass_reinforced"
+      },
+      "formula": [
+        "$max_durability",
+        0.5,
+        "*",
+        "duplicate",
+        "$durability",
+        "-",
+        "non-negative",
+        "!/",
+        "ceil",
+        0.15,
+        "*",
+        "$level",
+        "*",
+        "non-negative"
+      ],
+      "percent": true,
+      "variables": {
+        "durability": "tconstruct:tool_durability",
+        "max_durability": {
+          "type": "tconstruct:tool_stat",
+          "stat": "tconstruct:durability"
+        }
+      }
+    },
+    {
+      "type": "tconstruct:protection",
+      "damage_source": "mantle:can_protect",
+      "formula": [
+        "$max_durability",
+        0.5,
+        "*",
+        "duplicate",
+        "$durability",
+        "!-",
+        "non-negative",
+        "!/",
+        "ceil",
+        "$level",
+        "*",
+        1.0,
+        "*",
+        "$protection",
+        "+"
+      ],
+      "tool": {
+        "type": "mantle:tag",
+        "tag": "tconstruct:modifiable/armor/worn"
+      },
+      "variables": {
+        "durability": "tconstruct:tool_durability",
+        "max_durability": {
+          "type": "tconstruct:tool_stat",
+          "stat": "tconstruct:durability"
+        }
+      }
+    }
+  ]
+}

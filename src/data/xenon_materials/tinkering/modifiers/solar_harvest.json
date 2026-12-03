@@ -1,0 +1,52 @@
+{
+  "level_display": "tconstruct:default",
+  "modules": [
+    {
+      "type": "tconstruct:fluid_as_capacity",
+      "fluid": "xenon_materials:liquid_sunlight"
+    },
+    {
+      "type": "tconstruct:stat_boost",
+      "flat": 500.0,
+      "each_level": 500.0,
+      "operation": "add",
+      "stat": "tconstruct:tank_capacity"
+    },
+    {
+      "type": "tconstruct:trait",
+      "fixed_level": true,
+      "level": 1,
+      "name": "tconstruct:tank_handler"
+    },
+    {
+      "type": "tconstruct:loot_to_capacity",
+      "amount": 20,
+      "chance": {
+        "flat": 1.0
+      },
+      "consume": {
+        "tag": "xenon_materials:dim_lights"
+      }
+    },
+    {
+      "type": "tconstruct:loot_to_capacity",
+      "amount": 80,
+      "chance": {
+        "flat": 1.0
+      },
+      "consume": {
+        "tag": "xenon_materials:bright_lights"
+      }
+    },
+    {
+      "type": "tconstruct:time_to_capacity",
+      "chance": {
+        "each_level": 0.1
+      },
+      "tool": {
+        "type": "mantle:tag",
+        "tag": "tconstruct:modifiable/armor/worn"
+      }
+    }
+  ]
+}

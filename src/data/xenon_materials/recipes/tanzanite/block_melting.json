@@ -1,0 +1,10 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "xenon_materials:tanzanite_block" },
+  "result": {
+    "fluid": "xenon_materials:molten_tanzanite",
+    "amount": 900
+  },
+  "temperature": 922,
+  "time": 320
+}

@@ -4,6 +4,12 @@
   "modifier.xenon_materials.top_hat": "Top Hat",
   "modifier.xenon_materials.top_hat.flavor": "Like a certain blue guy",
   "modifier.xenon_materials.top_hat.description": "Gives your tool a fancy top hat!",
+
+  "fluid_type.xenon_materials.liquid_sunlight": "Liquid Sunlight",
+  "block.xenon_materials.liquid_sunlight": "Liquid Sunlight",
+  "fluid.xenon_materials.liquid_sunlight": "Liquid Sunlight",
+  "fluid.xenon_materials.liquid_sunlight_flowing": "Flowing Liquid Sunlight",
+  "item.xenon_materials.liquid_sunlight_bucket": "Liquid Sunlight Bucket",
   
   "block.xenon_materials.viridium_block": "Viridium Block",
   "item.xenon_materials.viridium_ingot": "Viridium Ingot",
@@ -205,7 +211,7 @@
   "modifier.xenon_materials.shroomspells.description": "Grants +10% Nature Spell Power, at the cost of -10% Fire Spell Resistance",
   
   "block.xenon_materials.jewelslime_block": "Jewelslime Block",
-  "item.xenon_materials.jewelslime_gem": "Jewelslime Gem",
+  "item.xenon_materials.jewelslime_gem": "Jewelslime",
   
   "fluid_type.xenon_materials.molten_jewelslime": "Molten Jewelslime",
   "block.xenon_materials.molten_jewelslime": "Molten Jewelslime",
@@ -452,10 +458,83 @@
 
   "modifier.xenon_materials.crepuscular": "Crepuscular",
   "modifier.xenon_materials.crepuscular.flavor": "It has nothing to do with crepes",
-  "modifier.xenon_materials.crepuscular.description": "Tool is faster or stronger depending on how bright it is",
+  "modifier.xenon_materials.crepuscular.description": "Tool is stronger in the light, faster in the dark",
   "modifier.xenon_materials.crepuscular.attack_damage": "Crepuscular Damage",
   "modifier.xenon_materials.crepuscular.mining_speed": "Crepuscular Mining",
   "modifier.xenon_materials.crepuscular.projectile_damage": "Crepuscular Power",
   "modifier.xenon_materials.crepuscular.draw_speed": "Crepuscular Speed",
-  "modifier.xenon_materials.crepuscular.resistance": "Protection"
+  "modifier.xenon_materials.crepuscular.resistance": "Protection",
+
+  "block.xenon_materials.heliodor_block": "Heliodor Block",
+  "item.xenon_materials.heliodor": "Heliodor",
+
+  "fluid_type.xenon_materials.molten_heliodor": "Molten Heliodor",
+  "block.xenon_materials.molten_heliodor": "Molten Heliodor",
+  "fluid.xenon_materials.molten_heliodor": "Molten Heliodor",
+  "fluid.xenon_materials.molten_heliodor_flowing": "Flowing Molten Heliodor",
+  "item.xenon_materials.molten_heliodor_bucket": "Molten Heliodor Bucket",
+  "fluid.xenon_materials.molten_heliodor.fluid_effect": "Molten heliodor...",
+
+  "material.xenon_materials.heliodor": "Heliodor",
+  "material.xenon_materials.heliodor.flavor": "A gift from the sun",
+  "material.xenon_materials.heliodor.encyclopedia": "Converts certain blocks into liquid sunlight. Dim lights (candles, glow lichen, magma blocks) grant 20mB, while bright lights (glowstone blocks, soul lanterns, shroomlights, blaze rods) grant 80mB.",
+  "material.xenon_materials.heliodor.encyclopedia.ranged": "Consumes 20mB of liquid sunlight per level to boost projectile velocity by +0.1 per level.",
+  "material.xenon_materials.heliodor.encyclopedia.armor": "Gives a 10% chance per level of generating 1mB of liquid sunlight per second.",
+
+  "modifier.xenon_materials.solar_harvest": "Solar Harvest",
+  "modifier.xenon_materials.solar_harvest.flavor": "Here comes the sun",
+  "modifier.xenon_materials.solar_harvest.description": "Converts certain light-emitting blocks into liquid sunlight",
+
+  "modifier.xenon_materials.solar_drive": "Solar Drive",
+  "modifier.xenon_materials.solar_drive.flavor": "Approaching lightspeed",
+  "modifier.xenon_materials.solar_drive.description": "Converts liquid sunlight into projectile velocity",
+  "modifier.xenon_materials.solar_drive.velocity": "Solar Drive Velocity",
+
+  "block.xenon_materials.tanzanite_block": "Tanzanite Block",
+  "item.xenon_materials.tanzanite": "Tanzanite",
+
+  "fluid_type.xenon_materials.molten_tanzanite": "Molten Tanzanite",
+  "block.xenon_materials.molten_tanzanite": "Molten Tanzanite",
+  "fluid.xenon_materials.molten_tanzanite": "Molten Tanzanite",
+  "fluid.xenon_materials.molten_tanzanite_flowing": "Flowing Molten Tanzanite",
+  "item.xenon_materials.molten_tanzanite_bucket": "Molten Tanzanite Bucket",
+  "fluid.xenon_materials.molten_tanzanite.fluid_effect": "Molten tanzanite...",
+
+  "material.xenon_materials.tanzanite": "Tanzanite",
+  "material.xenon_materials.tanzanite.flavor": "",
+  "material.xenon_materials.tanzanite.encyclopedia": "Grants +8% damage per level when above 50% durability, and reduces the chance of taking damage by 15% when remaining durability is less than half.",
+  "material.xenon_materials.tanzanite.encyclopedia.ranged": "Grants +0.75 projectile power per level when above 50% durability, and reduces the chance of taking damage by 15% when remaining durability is less than half.",
+  "material.xenon_materials.tanzanite.encyclopedia.armor": "Grants +4% protection per level when above 50% durability, and reduces the chance of taking damage by 15% when remaining durability is less than half.",
+
+  "modifier.xenon_materials.fractured": "Fractured",
+  "modifier.xenon_materials.fractured.flavor": "flavor text",
+  "modifier.xenon_materials.fractured.description": "Tool deals more damage when above half durability, lasts longer when below",
+  "modifier.xenon_materials.fractured.attack_damage": "Fractured Damage",
+  "modifier.xenon_materials.fractured.projectile_damage": "Fractured Power",
+  "modifier.xenon_materials.fractured.resistance": "Resistance",
+  "modifier.xenon_materials.fractured.reinforced": "Fractured Reinforcement",
+
+  "block.xenon_materials.alexandrite_block": "Alexandrite Block",
+  "item.xenon_materials.alexandrite": "Alexandrite",
+
+  "fluid_type.xenon_materials.molten_alexandrite": "Molten Alexandrite",
+  "block.xenon_materials.molten_alexandrite": "Molten Alexandrite",
+  "fluid.xenon_materials.molten_alexandrite": "Molten Alexandrite",
+  "fluid.xenon_materials.molten_alexandrite_flowing": "Flowing Molten Alexandrite",
+  "item.xenon_materials.molten_alexandrite_bucket": "Molten Alexandrite Bucket",
+  "fluid.xenon_materials.molten_alexandrite.fluid_effect": "Molten alexandrite...",
+
+  "material.xenon_materials.alexandrite": "Alexandrite",
+  "material.xenon_materials.alexandrite.flavor": "",
+  "material.xenon_materials.alexandrite.encyclopedia": "???",
+  "material.xenon_materials.alexandrite.encyclopedia.ranged": "???",
+  "material.xenon_materials.alexandrite.encyclopedia.armor": "???",
+
+  "modifier.xenon_materials.chrysoberyl": "Chrysoberyl",
+  "modifier.xenon_materials.chrysoberyl.flavor": "flavor text",
+  "modifier.xenon_materials.chrysoberyl.description": "???",
+
+  "modifier.xenon_materials.alexRanged": "???",
+  "modifier.xenon_materials.alexRanged.flavor": "flavor text",
+  "modifier.xenon_materials.alexRanged.description": "???"
 }

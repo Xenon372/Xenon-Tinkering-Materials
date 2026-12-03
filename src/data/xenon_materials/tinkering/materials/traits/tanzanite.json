@@ -1,0 +1,14 @@
+{
+  "default": [
+    { "name": "xenon_materials:fractured", "level": 1 }
+  ],
+  "perStat": {
+    "tconstruct:ranged": [
+      { "name": "xenon_materials:fractured", "level": 1 }
+    ],
+    "constructs_casting:adornment": [
+      { "name": "constructs_casting:ice_upgrade", "level": 1 },
+      { "name": "constructs_casting:lightning_upgrade", "level": 1 }
+    ]
+  }
+}

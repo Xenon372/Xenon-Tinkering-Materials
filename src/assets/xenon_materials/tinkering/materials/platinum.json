@@ -1,9 +1,22 @@
 {
+  "fallbacks": [ "metal" ],
   "color": "FFA3E7FE",
-  "fallbacks": [
-    "metal"
-  ],
   "generator": {
+    "transformer": {
+      "type": "tconstruct:recolor_sprite",
+      "color_mapping": {
+        "type": "tconstruct:grey_to_color",
+        "palette": {
+          "000": "FF000000",
+          "063": "FF1B4A54",
+          "102": "FF286B77",
+          "140": "FF5093A0",
+          "178": "FF79BCC6",
+          "216": "FFA6D7DD",
+          "255": "FFD5EAEF"
+        }
+      }
+    },
     "supported_stats": [
       "tconstruct:head",
       "tconstruct:handle",
@@ -19,42 +32,6 @@
       "tconstruct:plating_shield",
       "tconstruct:maille",
       "tconstruct:armor_maille"
-    ],
-    "transformer": {
-      "type": "tconstruct:recolor_sprite",
-      "color_mapping": {
-        "type": "tconstruct:grey_to_color",
-        "palette": [
-          {
-            "color": "FF000000",
-            "grey": 0
-          },
-          {
-            "color": "FF1B4A54",
-            "grey": 63
-          },
-          {
-            "color": "FF286B77",
-            "grey": 102
-          },
-          {
-            "color": "FF5093A0",
-            "grey": 140
-          },
-          {
-            "color": "FF79BCC6",
-            "grey": 178
-          },
-          {
-            "color": "FFA6D7DD",
-            "grey": 216
-          },
-          {
-            "color": "FFD5EAEF",
-            "grey": 255
-          }
-        ]
-      }
-    }
+    ]
   }
 }

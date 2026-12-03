@@ -13,6 +13,9 @@
     "xenon_materials:platinum_gold_block",
     "xenon_materials:deepbrass_block",
     "xenon_materials:brimsteel_block",
-    "xenon_materials:twilight_bronze_block"
+    "xenon_materials:twilight_bronze_block",
+    "xenon_materials:heliodor_block",
+    "xenon_materials:tanzanite_block",
+    "xenon_materials:alexandrite_block"
   ]
 }

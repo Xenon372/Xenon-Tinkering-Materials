@@ -1,8 +1,10 @@
 {
   "values": [
+    "#forge:storage_blocks/alexandrite",
     "#forge:storage_blocks/bluehat",
     "#forge:storage_blocks/brimsteel",
     "#forge:storage_blocks/deepbrass",
+    "#forge:storage_blocks/heliodor",
     "#forge:storage_blocks/jewelslime",
     "#forge:storage_blocks/grimslime",
     "#forge:storage_blocks/midday_bronze",
@@ -10,6 +12,7 @@
     "#forge:storage_blocks/neutralite",
     "#forge:storage_blocks/platinum",
     "#forge:storage_blocks/platinum_gold",
+    "#forge:storage_blocks/tanzanite",
     "#forge:storage_blocks/twilight_bronze",
     "#forge:storage_blocks/viridium",
     "#forge:storage_blocks/vermillium"

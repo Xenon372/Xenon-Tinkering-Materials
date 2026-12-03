@@ -1,0 +1,8 @@
+{
+    "loader": "mantle:colored_block",
+    "parent": "block/cube_all",
+    "textures": {
+        "all":   "xenon_materials:block/tanzanite_block"
+    },
+    "colors": [{ "luminosity": 9 }]
+}

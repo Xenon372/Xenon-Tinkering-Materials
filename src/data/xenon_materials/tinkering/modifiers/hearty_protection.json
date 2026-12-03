@@ -22,6 +22,10 @@
         "$protection",
         "+"
       ],
+      "tool": {
+        "type": "mantle:tag",
+        "tag": "tconstruct:modifiable/armor"
+      },
       "variables": {
         "health": {
           "type": "tconstruct:entity",

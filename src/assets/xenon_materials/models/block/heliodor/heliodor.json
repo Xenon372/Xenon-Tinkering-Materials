@@ -1,0 +1,8 @@
+{
+    "loader": "mantle:colored_block",
+    "parent": "block/cube_all",
+    "textures": {
+        "all":   "xenon_materials:block/heliodor_block"
+    },
+    "colors": [{ "luminosity": 9 }]
+}

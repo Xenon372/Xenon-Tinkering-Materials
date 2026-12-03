@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "fluid": "xenon_materials:molten_alexandrite",
+    "amount": 900
+  },
+  "result": "xenon_materials:alexandrite_block",
+  "cooling_time": 180
+}

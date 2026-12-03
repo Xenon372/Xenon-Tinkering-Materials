@@ -13,6 +13,9 @@
     "xenon_materials:brimsteel",
     "xenon_materials:hardlight",
     "xenon_materials:firelight_silk",
-    "xenon_materials:twilight_bronze"
+    "xenon_materials:twilight_bronze",
+    "xenon_materials:heliodor",
+    "xenon_materials:tanzanite",
+    "xenon_materials:alexandrite"
   ]
 }

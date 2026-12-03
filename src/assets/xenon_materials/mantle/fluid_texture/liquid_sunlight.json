@@ -1,0 +1,5 @@
+{
+  "color": "FFFFFFFF",
+  "flowing": "xenon_materials:fluid/liquid_sunlight/flowing",
+  "still": "xenon_materials:fluid/liquid_sunlight/still"
+}

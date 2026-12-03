@@ -20,7 +20,7 @@
       ],
       "tool": {
         "type": "mantle:tag",
-        "tag": "tconstruct:modifiable/armor"
+        "tag": "tconstruct:modifiable/ranged"
       },
       "percent": false,
       "stat": "tconstruct:velocity",

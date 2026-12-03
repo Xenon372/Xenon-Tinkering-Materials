@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "xenon_materials:molten_jewelslime"
+    "xenon_materials:molten_alexandrite",
+    "xenon_materials:molten_heliodor",
+    "xenon_materials:molten_jewelslime",
+    "xenon_materials:molten_tanzanite"
   ]
 }

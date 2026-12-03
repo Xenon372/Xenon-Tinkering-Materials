@@ -1,23 +1,20 @@
 {
-  "fallbacks": [
-    "slime_metal",
-    "metal"
-  ],
+  "fallbacks": [ "slime_metal", "metal" ],
   "color": "9E4416",
   "generator": {
     "transformer": {
       "type": "tconstruct:recolor_sprite",
       "color_mapping": {
         "type": "tconstruct:grey_to_color",
-        "palette": [
-          { "grey": 0,   "color": "FF000000" },
-          { "grey": 63,  "color": "FF460000" },
-          { "grey": 102, "color": "FF7D2300" },
-          { "grey": 140, "color": "FF963C0E" },
-          { "grey": 178, "color": "FF9E4416" },
-          { "grey": 216, "color": "FFBB6133" },
-          { "grey": 255, "color": "FFD07648" }
-        ]
+        "palette": {
+          "000": "FF000000",
+          "063": "FF460000",
+          "102": "FF7D2300",
+          "140": "FF963C0E",
+          "178": "FF9E4416",
+          "216": "FFBB6133",
+          "255": "FFD07648"
+        }
       }
     },
     "supportedStats": [

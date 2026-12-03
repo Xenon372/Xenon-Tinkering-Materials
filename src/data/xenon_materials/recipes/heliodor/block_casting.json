@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "fluid": "xenon_materials:molten_heliodor",
+    "amount": 900
+  },
+  "result": "xenon_materials:heliodor_block",
+  "cooling_time": 180
+}

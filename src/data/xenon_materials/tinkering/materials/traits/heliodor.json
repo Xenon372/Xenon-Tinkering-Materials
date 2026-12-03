@@ -1,0 +1,14 @@
+{
+  "default": [
+    { "name": "xenon_materials:solar_harvest", "level": 1 }
+  ],
+  "perStat": {
+    "tconstruct:ranged": [
+      { "name": "xenon_materials:solar_drive", "level": 1 }
+    ],
+    "constructs_casting:adornment": [
+      { "name": "constructs_casting:fire_upgrade", "level": 1 },
+      { "name": "constructs_casting:holy_upgrade", "level": 1 }
+    ]
+  }
+}
