@@ -124,7 +124,7 @@
       ],
       "tool": {
         "type": "mantle:tag",
-        "tag": "tconstruct:modifiable/armor/worn"
+        "tag": "tconstruct:modifiable/armor"
       },
       "variables": {
         "durability": "tconstruct:tool_durability",

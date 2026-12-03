@@ -1,5 +1,5 @@
 {
-  "fallbacks": [ "crystal", "contrast" ],
+  "fallbacks": [ "crystal" ],
   "color": "E0522CBA",
   "generator": {
     "transformer": {
@@ -8,10 +8,10 @@
         "type": "tconstruct:grey_to_color",
         "palette": {
           "000": "E0000000",
-          "063": "E04125A4",
-          "102": "E0094735",
-          "140": "E0094735",
-          "178": "E07751DF",
+          "063": "E000210A",
+          "102": "E0073627",
+          "140": "E011504A",
+          "178": "E02F68B2",
           "216": "E09771FF",
           "255": "E0B596F6"
         }

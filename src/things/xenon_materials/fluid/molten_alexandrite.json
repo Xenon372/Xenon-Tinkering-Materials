@@ -16,7 +16,7 @@
     "parent": "",
     "still_texture": "tconstruct:fluid/molten/transparent/still",
     "flowing_texture": "tconstruct:fluid/molten/transparent/flowing",
-    "color": [38,0,142],
+    "color": [8,52,44],
     "density": 2000,
     "luminosity": 6,
     "temperature": 1550,
