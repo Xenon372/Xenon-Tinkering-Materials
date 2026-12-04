@@ -13,8 +13,8 @@ https://www.curseforge.com/minecraft/mc-mods/xenons-tinkering-materials
 	- Platformer (Armor): Lets you move faster, fall further without getting hurt, and boots let you double jump.
 	
 * **Brimsteel:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/brimsteel_ingot.gif">
-	- Thermodynamic (Harvest, Ranged): Grants increased mining speed, drawspeed and accuracy while on fire.
-	- Firewall (Armor): Grants increased protection while burning but you take more damage from fire.
+	- Thermodynamic (Harvest, Ranged): Grants increased mining speed, draw speed and accuracy while on fire.
+	- Firewall (Armor): Grants increased protection while burning, but you take more damage from fire.
 	
 * **Deepbrass:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/deepbrass_ingot.png">
 	- Subterranean: Grants increased damage and reinforces armor the further underground you are.
@@ -25,11 +25,13 @@ https://www.curseforge.com/minecraft/mc-mods/xenons-tinkering-materials
 * **Firelight Silk:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/firelight_silk.png">
 	- Autosmelt (Harvest): Automatically smelts mob and block drops.
 	- Tempered Protection (Armor): Protects from attackers who are burning.
+    - Fire Specialization (Magic Cloth): Boosts the power of your fire spells at the cost of making other spells weaker. **(Construct's Casting Required)**
 	
 * **Fungal:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/mushroom_medley.png">
 	- Earth Eater (Harvest): Mining dirt protects the tool from damage.
 	- Sporeshot (Ranged): Poisons targets.
 	- Sporeburst (Armor): Poisons attackers.
+    - Shroomspells (Wand Rods and Spellbook Covers): Makes your nature spells stronger, but you take more damage from fire spells. **(Construct's Casting Required)**
 	
 * **Grimslime:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/grimslime_ingot.png">
 	- Overreap (Melee): Tool consumes common mob drops (flesh, bones, slime) to refill overslime.
@@ -38,9 +40,11 @@ https://www.curseforge.com/minecraft/mc-mods/xenons-tinkering-materials
 	
 * **Hardlight:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/hardlight_sheet.gif">
 	- Oscillating: Deals increased damage against armored targets and boosts mining speed against blocks with high hardness (stone, obsidian, etc.)
+    - Superluminal (Adornment): Boosts spell power and cooldown reduction if you're not wearing armor. **(Construct's Casting Required)**
 	
 * **Jewelslime:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/jewelslime_gem.png">
 	- Overheart: Boosts max health based on overslime capacity.
+    - Heartbound (Adornment): Boosts spell power when max health exceeds 10 hearts. **(Construct's Casting Required)**
 	
 * **Midday Bronze:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/midday_bronze_ingot.png">
 	- Diurnal (Melee): Grants increased damage if you've slept recently.
@@ -64,9 +68,11 @@ https://www.curseforge.com/minecraft/mc-mods/xenons-tinkering-materials
 * **Pykrete:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/pykrete_bar.png">
 	- Frostborn (Melee, Ranged, Armor): Grants increased damage in cold biomes.
 	- Frigid (Ammo): Deals increased damage against fire immune mobs.
+    - Frostyspells (Wand Rods and Spellbook Covers): Boosts spell power and cooldown reduction in cold biomes. **(Construct's Casting Required)**
 	
 * **Soggy Paper:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/soggy_paper.png">
 	- Flimsy: Grants two upgrade slots at the cost of your tool's stats.
+    - Soggyspells (Magic Cloth): Grants two upgrade slots at the cost of spell power. **(Construct's Casting Required)**
 	
 * **Twilight Bronze:** <img width=32 src="https://github.com/Xenon372/Image-Repository/blob/main/Xenon's%20Tinkering%20Materials/twilight_bronze_ingot.png">
 	- Crepuscular: Grants increased damage in the light, boosts speed in the dark.
