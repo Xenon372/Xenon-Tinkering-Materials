@@ -1,0 +1,35 @@
+{
+  "fallbacks": [ "wood", "stick" ],
+  "color": "FEAC6D",
+  "luminosity": 10,
+  "generator": {
+    "transformer": {
+      "type": "tconstruct:recolor_sprite",
+      "color_mapping": {
+        "type": "tconstruct:grey_to_color",
+        "palette": {
+          "000": "FF000000",
+          "063": "FFB62F09",
+          "102": "FFD7510B",
+          "140": "FFE47205",
+          "178": "FFFEAC6D",
+          "216": "FFFEDD9F",
+          "255": "FFFFC67F"
+        }
+      }
+    },
+    "supportedStats": [
+      "tconstruct:head",
+      "tconstruct:handle",
+      "tconstruct:binding",
+      "tconstruct:repair_kit",
+      "tconstruct:limb",
+      "tconstruct:grip",
+      "tconstruct:shield_core",
+      "tconstruct:maille",
+      "tconstruct:arrow_shaft",
+      "constructs_casting:magic_base"
+    ],
+    "ignoreMaterialStats": false
+  }
+}

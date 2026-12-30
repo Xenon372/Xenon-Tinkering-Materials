@@ -29,30 +29,30 @@
       "armor": 2.0,
       "durability": 330,
       "toughness": 1.0,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "tconstruct:plating_chestplate": {
       "armor": 6.0,
       "durability": 480,
       "toughness": 1.0,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "tconstruct:plating_leggings": {
       "armor": 5.0,
       "durability": 450,
       "toughness": 1.0,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "tconstruct:plating_boots": {
       "armor": 2.0,
       "durability": 390,
       "toughness": 1.0,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "tconstruct:plating_shield": {
       "durability": 540,
       "toughness": 1.0,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "constructs_casting:adornment": {}
   }

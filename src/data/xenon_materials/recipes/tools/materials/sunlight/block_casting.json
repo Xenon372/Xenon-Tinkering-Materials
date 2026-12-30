@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "fluid": "xenon_materials:liquid_sunlight",
+    "amount": 1000
+  },
+  "result": "xenon_materials:solar_crystal_block",
+  "cooling_time": 137
+}

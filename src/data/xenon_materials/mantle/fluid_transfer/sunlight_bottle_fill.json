@@ -1,0 +1,11 @@
+{
+  "type": "mantle:fill_item",
+  "fluid": {
+    "amount": 250,
+    "fluid": "xenon_materials:liquid_sunlight"
+  },
+  "input": {
+    "item": "minecraft:glass_bottle"
+  },
+  "result": "xenon_materials:sunlight_bottle"
+}

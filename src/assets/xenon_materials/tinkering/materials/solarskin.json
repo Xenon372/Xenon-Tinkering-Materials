@@ -1,0 +1,33 @@
+{
+  "color": "FFF6E140",
+  "fallbacks": [
+    "cloth"
+  ],
+  "generator": {
+    "supported_stats": [
+      "tconstruct:bowstring",
+      "tconstruct:cuirass",
+      "tconstruct:armor_cuirass",
+      "tconstruct:repair_kit",
+      "tconstruct:maille",
+      "tconstruct:armor_maille"
+    ],
+    "transformer": {
+      "type": "tconstruct:recolor_sprite",
+      "color_mapping": {
+        "type": "tconstruct:grey_to_color",
+        "palette": {
+          "000": "FF000000",
+          "063": "FF9E5D00",
+          "102": "FFB18400",
+          "127": "FFBA8A07",
+          "140": "FFC19B0D",
+          "178": "FFD8BD23",
+          "193": "FFE0C82B",
+          "216": "FFF6E140",
+          "255": "FFFFFF8C"
+        }
+      }
+    }
+  }
+}

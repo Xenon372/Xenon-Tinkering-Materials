@@ -7,8 +7,7 @@
     },
     {
       "type": "tconstruct:stat_boost",
-      "flat": 500.0,
-      "each_level": 500.0,
+      "flat": 1000.0,
       "operation": "add",
       "stat": "tconstruct:tank_capacity"
     },
@@ -21,7 +20,7 @@
     {
       "type": "tconstruct:launch_capacity",
       "grant": {
-        "each_level": -20
+        "each_level": -25
       }
     },
     {

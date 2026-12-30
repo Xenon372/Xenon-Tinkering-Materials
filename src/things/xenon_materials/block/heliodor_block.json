@@ -4,7 +4,6 @@
   "requires_tool_for_drops": true,
   "explosion_resistance": 6,
   "destroy_time": 6,
-  "sound_type": "minecraft:metal",
-  "not_solid": false,
+  "sound_type": "minecraft:amethyst",
   "item": {}  
 }

@@ -1,6 +1,6 @@
 {
   "fallbacks": [ "circadian_metal", "metal" ],
-  "color": "E18A1E",
+  "color": "E16D1E",
   "generator": {
     "transformer": {
       "type": "tconstruct:recolor_sprite",
@@ -8,12 +8,12 @@
         "type": "tconstruct:grey_to_color",
         "palette": {
           "000": "FF000000",
-          "063": "FF420700",
-          "102": "FF521301",
-          "140": "FF874415",
-          "178": "FFA65C1F",
-          "216": "FFE18A1E",
-          "255": "FFFFC10B"
+          "063": "FF430003",
+          "102": "FF520701",
+          "140": "FF884415",
+          "178": "FFA6481F",
+          "216": "FFE16D1E",
+          "255": "FFFFB626"
         }
       }
     },

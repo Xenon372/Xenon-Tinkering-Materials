@@ -1,11 +1,8 @@
 {
   "default": [
-    { "name": "xenon_materials:chrysoberyl", "level": 1 }
+    { "name": "xenon_materials:pleochroic", "level": 1 }
   ],
   "perStat": {
-    "tconstruct:ranged": [
-      { "name": "xenon_materials:chrysoberyl", "level": 1 }
-    ],
     "constructs_casting:adornment": [
       { "name": "constructs_casting:ender_upgrade", "level": 1 },
       { "name": "constructs_casting:nature_upgrade", "level": 1 }

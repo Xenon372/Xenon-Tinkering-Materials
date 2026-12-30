@@ -7,8 +7,7 @@
     },
     {
       "type": "tconstruct:stat_boost",
-      "flat": 500.0,
-      "each_level": 500.0,
+      "flat": 1000.0,
       "operation": "add",
       "stat": "tconstruct:tank_capacity"
     },
@@ -20,7 +19,7 @@
     },
     {
       "type": "tconstruct:loot_to_capacity",
-      "amount": 20,
+      "amount": 25,
       "chance": {
         "flat": 1.0
       },
@@ -30,7 +29,7 @@
     },
     {
       "type": "tconstruct:loot_to_capacity",
-      "amount": 80,
+      "amount": 50,
       "chance": {
         "flat": 1.0
       },
@@ -41,11 +40,59 @@
     {
       "type": "tconstruct:time_to_capacity",
       "chance": {
-        "each_level": 0.1
+        "each_level": 0.2
       },
       "tool": {
         "type": "mantle:tag",
         "tag": "tconstruct:modifiable/armor/worn"
+      }
+    },
+    {
+      "type": "tconstruct:mining_capacity",
+      "grant": {
+        "flat": -25
+      },
+      "run_before": false,
+      "tool": {
+        "type": "tconstruct:variable_range",
+        "interval": "right_open",
+        "min": 25.0,
+        "variable": {
+          "type": "tconstruct:fluid_amount",
+          "fluid": {
+            "type": "mantle:tag",
+            "tag": "xenon_materials:liquid_sunlight"
+          },
+          "source": "persistent"
+        }
+      }
+    },
+    {
+      "type": "tconstruct:conditional_mining_speed",
+      "formula": [
+        "$charge",
+        1.0,
+        "min",
+        0.15,
+        "*",
+        "$level",
+        "*",
+        1.0,
+        "+",
+        "$speed",
+        "*"
+      ],
+      "percent": true,
+      "require_effective": true,
+      "variables": {
+        "charge": {
+          "type": "tconstruct:fluid_amount",
+          "fluid": {
+            "type": "mantle:tag",
+            "tag": "xenon_materials:liquid_sunlight"
+          },
+          "source": "persistent"
+        }
       }
     }
   ]

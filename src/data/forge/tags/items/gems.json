@@ -3,6 +3,7 @@
     "#forge:gems/alexandrite",
     "#forge:gems/heliodor",
     "#forge:gems/jewelslime",
-    "#forge:gems/tanzanite"
+    "#forge:gems/tanzanite",
+    "xenon_materials:solar_crystal"
   ]
 }

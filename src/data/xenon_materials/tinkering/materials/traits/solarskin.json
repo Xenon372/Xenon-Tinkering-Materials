@@ -1,0 +1,11 @@
+{
+  "default": [
+    { "name": "xenon_materials:oversol", "level": 1 },
+    { "name": "tconstruct:overslime", "level": 1 }
+  ],
+  "perStat": {
+    "constructs_casting:magic_cloth": [
+      { "name": "xenon_materials:sunnyspells", "level": 1 }
+    ]
+  }
+}

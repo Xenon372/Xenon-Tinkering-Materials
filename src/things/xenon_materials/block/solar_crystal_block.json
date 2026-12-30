@@ -1,0 +1,10 @@
+{
+  "type": "plain",
+  "map_color": "gold",
+  "requires_tool_for_drops": true,
+  "explosion_resistance": 3,
+  "destroy_time": 4,
+  "sound_type": "minecraft:amethyst",
+  "light_emission": 14,
+  "item": {}  
+}

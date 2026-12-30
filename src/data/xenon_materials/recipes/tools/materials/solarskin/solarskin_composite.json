@@ -1,0 +1,10 @@
+{
+  "type": "tconstruct:material_fluid",
+  "fluid": {
+    "amount": 250,
+    "fluid": "xenon_materials:liquid_sunlight"
+  },
+  "input": "tconstruct:leather",
+  "output": "xenon_materials:solarskin",
+  "temperature": 847
+}

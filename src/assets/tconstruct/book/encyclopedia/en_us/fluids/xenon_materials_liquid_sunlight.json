@@ -1,0 +1,11 @@
+{
+  "text": "Liquid sunlight is the perfect fluid for lighting up your world.",
+  "entity": [
+    "3.0 Fire Damage",
+    "15 seconds Glowing"
+  ],
+  "block": [
+    "Places Glow",
+    "Lingering cloud with 15 seconds Glowing"
+  ]
+}

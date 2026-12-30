@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "tconstruct:arrow_head": {},
+    "tconstruct:slime": {
+      "durability": 150,
+      "overslime_capacity": 175
+    },
+    "constructs_casting:adornment": {}
+  }
+}

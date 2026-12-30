@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "xenon_materials:solar_crystal"
+  },
+  "material": "xenon_materials:sunlight",
+  "needed": 1,
+  "value": 1
+}

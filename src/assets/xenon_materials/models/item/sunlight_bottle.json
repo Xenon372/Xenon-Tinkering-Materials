@@ -1,0 +1,9 @@
+{
+    "loader": "mantle:item_layer",
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "xenon_materials:item/sunlight_contents",
+        "layer1": "tconstruct:item/bottle/bottle_reversed"
+    },
+    "layers": [{ "luminosity": 12 }]
+}

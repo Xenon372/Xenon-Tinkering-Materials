@@ -1,15 +1,12 @@
 {
   "itemGroup.xenon_materials.xenon_materials": "Xenon's Tinkering Materials",
 
+  "gui.xenon_materials.fluid.crystal": "%s crystals",
+  "gui.xenon_materials.fluid.shard": "%s shards",
+
   "modifier.xenon_materials.top_hat": "Top Hat",
   "modifier.xenon_materials.top_hat.flavor": "Like a certain blue guy",
   "modifier.xenon_materials.top_hat.description": "Gives your tool a fancy top hat!",
-
-  "fluid_type.xenon_materials.liquid_sunlight": "Liquid Sunlight",
-  "block.xenon_materials.liquid_sunlight": "Liquid Sunlight",
-  "fluid.xenon_materials.liquid_sunlight": "Liquid Sunlight",
-  "fluid.xenon_materials.liquid_sunlight_flowing": "Flowing Liquid Sunlight",
-  "item.xenon_materials.liquid_sunlight_bucket": "Liquid Sunlight Bucket",
   
   "block.xenon_materials.viridium_block": "Viridium Block",
   "item.xenon_materials.viridium_ingot": "Viridium Ingot",
@@ -184,6 +181,7 @@
   "material.xenon_materials.fungal.brown": "Brown Fungus",
   "material.xenon_materials.fungal.warped": "Warped Fungus",
   "material.xenon_materials.fungal.crimson": "Crimson Fungus",
+  "material.xenon_materials.fungal.shroomlight": "Shroomlight",
   "material.xenon_materials.fungal.flavor": "Mildly mundane mushroom material",
   "material.xenon_materials.fungal.encyclopedia": "Mining dirt has a 20% chance per level of consuming the dirt to grant +3 soilshield. Richer soil types, such as mycelium and mud, grant +5 soilshield.",
   "material.xenon_materials.fungal.encyclopedia.ranged": "Causes 5 seconds of poison at the modifier level. Consecutive hits replace the duration instead of adding to it.",
@@ -252,7 +250,7 @@
   
   "modifier.xenon_materials.overreap": "Overreap",
   "modifier.xenon_materials.overreap.flavor": "You reap what you sow",
-  "modifier.xenon_materials.overreap.description": "Tool consumes common mob drops to replenish overslime",
+  "modifier.xenon_materials.overreap.description": "Tool consumes bones, flesh and slime from slain mobs to replenish overslime",
   "modifier.xenon_materials.overward": "Overward",
   "modifier.xenon_materials.overward.flavor": "Spell eater",
   "modifier.xenon_materials.overward.description": "Armor gains overslime when taking magic damage",
@@ -428,7 +426,7 @@
 
   "modifier.xenon_materials.superluminal": "Superluminal",
   "modifier.xenon_materials.superluminal.flavor": "Faster than light",
-  "modifier.xenon_materials.superluminal.description": "Increases spell power by 4% and cooldown reduction by 15% per piece of armor you don't wear",
+  "modifier.xenon_materials.superluminal.description": "Increases spell power and cooldown reduction by 15%, reduced per piece of armor you wear",
   "modifier.xenon_materials.superluminal.spell_power": "Superluminal Spell Power",
   "modifier.xenon_materials.superluminal.cooldown_reduction": "Superluminal Cooldown Reduction",
 
@@ -477,13 +475,14 @@
 
   "material.xenon_materials.heliodor": "Heliodor",
   "material.xenon_materials.heliodor.flavor": "A gift from the sun",
-  "material.xenon_materials.heliodor.encyclopedia": "Converts certain blocks into liquid sunlight. Dim lights (candles, glow lichen, magma blocks) grant 20mB, while bright lights (glowstone blocks, soul lanterns, shroomlights, blaze rods) grant 80mB.",
-  "material.xenon_materials.heliodor.encyclopedia.ranged": "Consumes 20mB of liquid sunlight per level to boost projectile velocity by +0.1 per level.",
-  "material.xenon_materials.heliodor.encyclopedia.armor": "Gives a 10% chance per level of generating 1mB of liquid sunlight per second.",
+  "material.xenon_materials.heliodor.encyclopedia": "Converts certain items (glowstone, shroomlights, blaze rods, magma) into 50mB of liquid sunlight. Tools consume 25mB of liquid sunlight to boost mining speed by 15% per level.",
+  "material.xenon_materials.heliodor.encyclopedia.ranged": "Consumes 25mB of liquid sunlight per level to boost projectile velocity by +0.1 per level.",
+  "material.xenon_materials.heliodor.encyclopedia.armor": "Gives a 20% chance per level of generating 1mB of liquid sunlight per second.",
 
   "modifier.xenon_materials.solar_harvest": "Solar Harvest",
   "modifier.xenon_materials.solar_harvest.flavor": "Here comes the sun",
-  "modifier.xenon_materials.solar_harvest.description": "Converts certain light-emitting blocks into liquid sunlight",
+  "modifier.xenon_materials.solar_harvest.description": "Creates and consumes liquid sunlight to boost speed",
+  "modifier.xenon_materials.solar_harvest.mining_speed": "Solar Mining",
 
   "modifier.xenon_materials.solar_drive": "Solar Drive",
   "modifier.xenon_materials.solar_drive.flavor": "Approaching lightspeed",
@@ -501,18 +500,18 @@
   "fluid.xenon_materials.molten_tanzanite.fluid_effect": "Molten tanzanite...",
 
   "material.xenon_materials.tanzanite": "Tanzanite",
-  "material.xenon_materials.tanzanite.flavor": "",
+  "material.xenon_materials.tanzanite.flavor": "A type of zoisite",
   "material.xenon_materials.tanzanite.encyclopedia": "Grants +8% damage per level when above 50% durability, and reduces the chance of taking damage by 15% when remaining durability is less than half.",
   "material.xenon_materials.tanzanite.encyclopedia.ranged": "Grants +0.75 projectile power per level when above 50% durability, and reduces the chance of taking damage by 15% when remaining durability is less than half.",
   "material.xenon_materials.tanzanite.encyclopedia.armor": "Grants +4% protection per level when above 50% durability, and reduces the chance of taking damage by 15% when remaining durability is less than half.",
 
-  "modifier.xenon_materials.fractured": "Fractured",
-  "modifier.xenon_materials.fractured.flavor": "flavor text",
-  "modifier.xenon_materials.fractured.description": "Tool deals more damage when above half durability, lasts longer when below",
-  "modifier.xenon_materials.fractured.attack_damage": "Fractured Damage",
-  "modifier.xenon_materials.fractured.projectile_damage": "Fractured Power",
-  "modifier.xenon_materials.fractured.resistance": "Resistance",
-  "modifier.xenon_materials.fractured.reinforced": "Fractured Reinforcement",
+  "modifier.xenon_materials.unfractured": "Unfractured",
+  "modifier.xenon_materials.unfractured.flavor": "Keeping it together",
+  "modifier.xenon_materials.unfractured.description": "Tool deals more damage when above half durability, lasts longer when below",
+  "modifier.xenon_materials.unfractured.attack_damage": "Unfractured Damage",
+  "modifier.xenon_materials.unfractured.projectile_damage": "Unfractured Power",
+  "modifier.xenon_materials.unfractured.resistance": "Resistance",
+  "modifier.xenon_materials.unfractured.reinforced": "Unfractured Reinforcement",
 
   "block.xenon_materials.alexandrite_block": "Alexandrite Block",
   "item.xenon_materials.alexandrite": "Alexandrite",
@@ -526,15 +525,46 @@
 
   "material.xenon_materials.alexandrite": "Alexandrite",
   "material.xenon_materials.alexandrite.flavor": "",
-  "material.xenon_materials.alexandrite.encyclopedia": "???",
-  "material.xenon_materials.alexandrite.encyclopedia.ranged": "???",
-  "material.xenon_materials.alexandrite.encyclopedia.armor": "???",
+  "material.xenon_materials.alexandrite.encyclopedia": "Grants +7% attack speed and +25% XP per level from blocks and monsters.",
+  "material.xenon_materials.alexandrite.encyclopedia.ranged": "Grants +0.1 drawspeed and +25% XP per level from monsters killed by arrows.",
+  "material.xenon_materials.alexandrite.encyclopedia.armor": "Grants +1 toughness and 12.5% XP per level from blocks and monsters.",
 
-  "modifier.xenon_materials.chrysoberyl": "Chrysoberyl",
-  "modifier.xenon_materials.chrysoberyl.flavor": "flavor text",
-  "modifier.xenon_materials.chrysoberyl.description": "???",
+  "modifier.xenon_materials.pleochroic": "Pleochroic",
+  "modifier.xenon_materials.pleochroic.flavor": "flavor text",
+  "modifier.xenon_materials.pleochroic.description": "Tool is faster, tougher and gains bonus XP",
 
-  "modifier.xenon_materials.alexRanged": "???",
-  "modifier.xenon_materials.alexRanged.flavor": "flavor text",
-  "modifier.xenon_materials.alexRanged.description": "???"
+  "item.xenon_materials.sunlight_bottle": "Bottle of Sunlight",
+  "item.xenon_materials.solar_crystal": "Solar Crystal",
+  "block.xenon_materials.solar_crystal_block": "Solar Crystal Block",
+
+  "fluid_type.xenon_materials.liquid_sunlight": "Liquid Sunlight",
+  "block.xenon_materials.liquid_sunlight": "Liquid Sunlight",
+  "fluid.xenon_materials.liquid_sunlight": "Liquid Sunlight",
+  "fluid.xenon_materials.liquid_sunlight_flowing": "Flowing Liquid Sunlight",
+  "item.xenon_materials.liquid_sunlight_bucket": "Liquid Sunlight Bucket",
+
+  "material.xenon_materials.sunlight": "Sunlight",
+  "material.xenon_materials.sunlight.flavor": "A great remedy for a vitamin D deficiency",
+  "material.xenon_materials.sunlight.encyclopedia.ammo": "Ignites targets of melee attacks, fired arrows, and counterattacks",
+  "material.xenon_materials.sunlight.encyclopedia.slime": "10% of taken fire damage is absorbed and converted into overslime.",
+
+  "modifier.xenon_materials.oversol": "Oversol",
+  "modifier.xenon_materials.oversol.flavor": "SUNLIGHT!",
+  "modifier.xenon_materials.oversol.description": "Armor gains overslime when taking fire damage",
+
+  "item.tconstruct.slime_helmet.material.xenon_materials.sunlight": "Solarskull",
+  "item.tconstruct.slimy_chestplate.material.xenon_materials.sunlight": "Solarcage",
+  "item.tconstruct.slime_leggings.material.xenon_materials.sunlight": "Solarshell",
+  "item.tconstruct.slime_boots.material.xenon_materials.sunlight": "Solarboots",
+  "item.tconstruct.slime_wings.material.xenon_materials.sunlight": "Solarwings",
+  "item.tinkers_bags.slimesatchel.material.xenon_materials.sunlight": "Solarsatchel",
+
+  "material.xenon_materials.solarskin": "Solarskin",
+  "material.xenon_materials.solarskin.flavor": "Feel the sun on your skin",
+  "material.xenon_materials.solarskin.encyclopedia.armor": "10% of taken fire damage is absorbed and converted into overslime.",
+
+  "modifier.xenon_materials.sunnyspells": "Sunnyspells",
+  "modifier.xenon_materials.sunnyspells.flavor": "Solar-powered spellcasting",
+  "modifier.xenon_materials.sunnyspells.description": "Increases spell power by up to 15% in full sunlight",
+  "modifier.xenon_materials.sunnyspells.spell_power": "Sunny Spell Power"
 }

@@ -1,8 +1,12 @@
 {
   "values": [
     "minecraft:glowstone",
-    "minecraft:soul_lantern",
     "minecraft:shroomlight",
-    "minecraft:blaze_rod"
+    "minecraft:blaze_rod",
+    "minecraft:magma_block",
+    {
+      "id": "twilight_forest:torchberries",
+      "required": false
+    }
   ]
 }

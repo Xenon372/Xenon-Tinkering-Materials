@@ -1,0 +1,10 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": { "item": "xenon_materials:solar_crystal_block" },
+  "result": {
+    "fluid": "xenon_materials:liquid_sunlight",
+    "amount": 1000
+  },
+  "temperature": 847,
+  "time": 130
+}

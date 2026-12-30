@@ -28,26 +28,26 @@
     "tconstruct:plating_helmet": {
       "armor": 2.0,
       "durability": 308,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "tconstruct:plating_chestplate": {
       "armor": 6.0,
       "durability": 448,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "tconstruct:plating_leggings": {
       "armor": 5.0,
       "durability": 420,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "tconstruct:plating_boots": {
       "armor": 2.0,
       "durability": 364,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "tconstruct:plating_shield": {
       "durability": 504,
-      "knockback_resistance": 0.5
+      "knockback_resistance": 0.05
     },
     "constructs_casting:adornment": {}
   }

@@ -1,9 +1,6 @@
 {
   "values": [
     "minecraft:glowstone_dust",
-    "#minecraft:candles",
-    "minecraft:glow_berries",
-    "minecraft:glow_lichen",
-    "minecraft:magma_block"
+    "minecraft:magma_cream"
   ]
 }

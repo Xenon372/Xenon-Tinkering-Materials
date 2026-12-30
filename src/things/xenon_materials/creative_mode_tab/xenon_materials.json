@@ -89,6 +89,9 @@
     "xenon_materials:alexandrite_block",
     "xenon_materials:molten_alexandrite_bucket",
 
-    "xenon_materials:liquid_sunlight_bucket"
+    "xenon_materials:liquid_sunlight_bucket",
+    "xenon_materials:sunlight_bottle",
+    "xenon_materials:solar_crystal",
+    "xenon_materials:solar_crystal_block"
   ]
 }

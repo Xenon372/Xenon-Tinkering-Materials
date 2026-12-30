@@ -15,6 +15,7 @@
     "#forge:storage_blocks/tanzanite",
     "#forge:storage_blocks/twilight_bronze",
     "#forge:storage_blocks/viridium",
-    "#forge:storage_blocks/vermillium"
+    "#forge:storage_blocks/vermillium",
+    "xenon_materials:solar_crystal_block"
   ]
 }

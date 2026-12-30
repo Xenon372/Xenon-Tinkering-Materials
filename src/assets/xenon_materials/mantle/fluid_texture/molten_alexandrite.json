@@ -1,0 +1,5 @@
+{
+  "color": "FFFFFFFF",
+  "flowing": "xenon_materials:fluid/molten_alexandrite/flowing",
+  "still": "xenon_materials:fluid/molten_alexandrite/still"
+}

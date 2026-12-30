@@ -2,7 +2,7 @@
   "type": "flowing",
   "slope_distance": 2,
   "dropoff": 4,
-  "tick_delay": 30,
+  "tick_delay": 40,
   "bucket": {
     "max_stack_size": 1,
     "container": "minecraft:bucket"
@@ -14,9 +14,9 @@
   },
   "fluid_type": {
     "parent": "",
-    "still_texture": "tconstruct:fluid/molten/transparent/still",
-    "flowing_texture": "tconstruct:fluid/molten/transparent/flowing",
-    "color": [8,52,44],
+    "still_texture": "xenon_materials:fluid/alexandrite/still",
+    "flowing_texture": "xenon_materials:fluid/alexandrite/flowing",
+    "color": [255,255,255],
     "density": 2000,
     "luminosity": 6,
     "temperature": 1550,

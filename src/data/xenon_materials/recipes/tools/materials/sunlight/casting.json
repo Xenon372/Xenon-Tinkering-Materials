@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_fluid",
+  "fluid": {
+    "amount": 250,
+    "fluid": "xenon_materials:liquid_sunlight"
+  },
+  "output": "xenon_materials:sunlight",
+  "temperature": 847
+}

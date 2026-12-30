@@ -1,0 +1,15 @@
+{
+  "perStat": {
+    "tconstruct:ammo": [
+      { "name": "tconstruct:fiery", "level": 1 }
+    ],
+    "tconstruct:slime": [
+      { "name": "xenon_materials:oversol", "level": 1 },
+      { "name": "tconstruct:overslime", "level": 1 }
+    ],
+    "constructs_casting:adornment": [
+      { "name": "constructs_casting:holy_upgrade", "level": 1 },
+      { "name": "constructs_casting:holy_dispulsion", "level": 1 }
+    ]
+  }
+}

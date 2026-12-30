@@ -1,0 +1,17 @@
+{
+  "tag": "xenon_materials:tooltips/crystal_large",
+  "units": [
+    {
+      "key": "gui.tconstruct.fluid.block",
+      "needed": 1000
+    },
+    {
+      "key": "gui.xenon_materials.fluid.crystal",
+      "needed": 250
+    },
+    {
+      "key": "gui.xenon_materials.fluid.shard",
+      "needed": 50
+    }
+  ]
+}

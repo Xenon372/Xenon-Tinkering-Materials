@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:casting_table",
+  "cooling_time": 48,
+  "fluid": {
+    "amount": 250,
+    "fluid": "xenon_materials:liquid_sunlight"
+  },
+  "result": "xenon_materials:solar_crystal"
+}

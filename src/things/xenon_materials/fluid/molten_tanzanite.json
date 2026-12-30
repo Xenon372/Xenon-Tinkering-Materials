@@ -2,7 +2,7 @@
   "type": "flowing",
   "slope_distance": 2,
   "dropoff": 4,
-  "tick_delay": 30,
+  "tick_delay": 40,
   "bucket": {
     "max_stack_size": 1,
     "container": "minecraft:bucket"

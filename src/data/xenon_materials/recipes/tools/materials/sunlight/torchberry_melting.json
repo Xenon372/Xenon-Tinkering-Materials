@@ -1,0 +1,16 @@
+{
+  "type": "tconstruct:melting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "ingredient": { "item": "twilight_forest:torchberries" },
+  "result": {
+    "fluid": "xenon_materials:liquid_sunlight",
+    "amount": 125
+  },
+  "temperature": 100,
+  "time": 24
+}
